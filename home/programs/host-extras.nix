@@ -26,6 +26,11 @@
     Unit = {
       Description = "Jellyfin MPV Shim";
       PartOf = ["graphical-session.target"];
+      # WantedBy alone doesn't order us after the target, so without this the
+      # shim can start before UWSM exports WAYLAND_DISPLAY; mpv then falls back
+      # to the DRM VO, fails ("Failed to acquire DRM master"), and plays audio
+      # with no window.
+      After = ["graphical-session.target"];
     };
     Service = {
       ExecStart = "${pkgs.jellyfin-mpv-shim}/bin/jellyfin-mpv-shim --no-gui";
