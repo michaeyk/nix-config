@@ -357,6 +357,10 @@ in {
     };
     settings = {
       window_border_width = "2pt";
+      # kitty 0.49 also persists the maximize state under this option: close
+      # one kitty while it's Mod+F-maximized and every new kitty opens
+      # maximized. Hyprland handles sizing, so remembering buys nothing.
+      remember_window_size = false;
       enable_audio_bell = false;
       detect_urls = true;
       enabled_layouts = "splits,stack";
