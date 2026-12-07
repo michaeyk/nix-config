@@ -496,13 +496,11 @@ in {
         Port = 22;
         HostName = "34.197.186.111";
         User = "mike";
-        ForwardAgent = true;
       };
       jbastion = {
         Port = 22;
         HostName = "3.208.183.51";
         User = "mike";
-        ForwardAgent = true;
       };
       ikaprod = {
         Port = 22;
