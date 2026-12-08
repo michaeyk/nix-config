@@ -534,7 +534,7 @@ in {
       style = "compact";
       show_preview = true;
       max_preview_height = 4;
-      sync_address = "http://michaelkim.net:8888";
+      sync_address = "https://atuin.michaelkim.net";
       sync_frequency = "5m";
       history_filter = [
         "^secret-tool"
