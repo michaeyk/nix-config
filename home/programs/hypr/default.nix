@@ -586,7 +586,7 @@ in {
       # fires on slow card ops, e.g. pass decrypts from the 5-min mbsync/vdirsyncer timers).
       yubikey_gpg_false_positive = {
         appname = "yubikey-touch-detector";
-        body = "*GPG*";
+        body = "*(gpg)*"; # dunst globs are case-sensitive; body is "Touch your YubiKey to continue (gpg)."
         skip_display = true;
         history_ignore = true;
       };
