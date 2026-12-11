@@ -580,6 +580,16 @@ in {
         appname = "yubikey-touch-detector";
         timeout = 5000;
       };
+
+      # All OpenPGP slots on the YubiKey have touch policy Off, so GPG-triggered
+      # alerts are always false positives (the detector's agent-proxy heuristic
+      # fires on slow card ops, e.g. pass decrypts from the 5-min mbsync/vdirsyncer timers).
+      yubikey_gpg_false_positive = {
+        appname = "yubikey-touch-detector";
+        body = "*GPG*";
+        skip_display = true;
+        history_ignore = true;
+      };
     };
   };
 
