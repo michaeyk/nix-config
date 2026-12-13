@@ -87,6 +87,9 @@
     libreoffice
     # glabels
 
+    # filesystems
+    exfatprogs # fsck.exfat, mkfs.exfat for USB drives
+
     # Raspberry Pi
     # rpi-imager
 
